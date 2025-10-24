@@ -8,5 +8,5 @@ Create a pull request with the best meme you find!
 
 **Deadline - 12 am**
 
-![Alt text](https://blog.codeitbro.com/wp-content/uploads/2025/08/git-remote-add-origin-meme.png)
+![Alt text](https://i.programmerhumor.io/2025/08/126daf39852b30ecae6f7740cd9bd8a5857cd31f62b45be6a9b7214dc499c303.png)
 1
